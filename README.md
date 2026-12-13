@@ -28,6 +28,7 @@
 | Project | Contribution | Status |
 | --- | --- | --- |
 | [hashicorp/terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) | [#51831](https://github.com/hashicorp/terraform-provider-aws/pull/51831) · docs: clarify `enable_dns_support` and `enable_dns_hostnames` on `aws_vpc` (fixes confusion reported in [#28058](https://github.com/hashicorp/terraform-provider-aws/issues/28058)) | 🟡 In review |
+| [external-secrets/external-secrets](https://github.com/external-secrets/external-secrets) | [#7442](https://github.com/external-secrets/external-secrets/pull/7442) · fix(oracle): return `NoSecretErr` when a secret is not found, so `deletionPolicy` is applied correctly (Go) | 🟡 In review |
 
 ### 🚀 Featured projects
 
