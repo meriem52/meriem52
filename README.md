@@ -40,12 +40,6 @@ Retrieval-Augmented Generation chatbot answering technical questions on 3GPP spe
 **[Detection-as-Code SOC lab](https://github.com/meriem52/detection-as-code-soc)**
 Security detections managed as code: Sigma rules, Elastic and Atomic Red Team.
 
-### 📊 GitHub stats
-
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meriem52&layout=compact&hide_border=true" alt="Top languages">
-</p>
-
 ---
 
 <p align="center"><i>Feel free to reach out on LinkedIn!</i></p>
