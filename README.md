@@ -1,14 +1,34 @@
-<p align="center"><img src="banner.svg" alt="Mariem Logtari: DevOps, Cloud, MLOps and AIOps engineering student" width="100%"></p>
+<a href="https://meriem52.github.io/Mariem_logtari/"><img src="assets/banner.svg" alt="Mariem Logtari: DevOps, Cloud, MLOps and AIOps engineering student" width="100%"></a>
 
 <p align="center">I build cloud-native platforms end to end (Terraform, Kubernetes, GitOps, CI/CD) and put ML and LLM systems into production with the same rigor: containers, supply-chain security, observability, evaluation and human-approved automation.</p>
 
 <p align="center">
-  <a href="https://meriem52.github.io/Mariem_logtari/"><img src="https://img.shields.io/badge/Portfolio-E0115F?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://meriem52.github.io/Mariem_logtari/"><img src="assets/button.svg" alt="View my portfolio" height="56"></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/mariem-logtari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:mariem.logtari.pro@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
+<img src="assets/figures.svg" alt="~50 tok/s LLM served with vLLM; −30% estimated GPU hosting cost; 35+ ShopFlow increments; 13/13 TerraPilot eval cases" width="100%">
+
+### 🚀 Featured projects
+
+<p align="center">
+  <a href="https://github.com/meriem52/cloud-native-platform"><img src="assets/card-cloud.svg" alt="ShopFlow: cloud-native platform" width="32%"></a>
+  <a href="https://github.com/meriem52/terrapilot"><img src="assets/card-aiops.svg" alt="TerraPilot: agentic IaC" width="32%"></a>
+  <a href="https://github.com/meriem52/multimodal-short-formats-generation"><img src="assets/card-mlops.svg" alt="Multimodal shorts: MLOps deployment" width="32%"></a>
+</p>
+
+### 💼 Experience
+
+| When | Role | Highlights |
+| --- | --- | --- |
+| Jun–Aug 2026 | **Cloud/DevOps & AI intern** · Acteek, Tunis | Modular Terraform on OVHcloud to serve LLMs with vLLM (8B model on L40S, ~50 tokens/s, first token under 400 ms); GPU matching engine ranking 20+ configurations (up to 30% estimated savings); 5-tool MCP server querying 30+ Prometheus/Grafana metrics (p95 under 2 s) |
+| Jun–Aug 2025 | **DevOps intern** · Hydatis, Tunis | Keycloak SSO federated with LDAP for 3 apps (50 accounts, 6 RBAC roles); GitLab CI/CD and Jenkins pipelines for 4 containerized apps; dev and staging environments with Terraform and Docker Compose |
+| Jun–Aug 2024 | **AI & DevOps intern** · CIMF, Tunis | AI fraud detection: model detecting fraudulent transactions, containerized and integrated into a CI/CD pipeline |
+| 2022–2027 | **Engineering degree** · INSAT, Tunis | Networks & Telecommunications, Cybersecurity track; member of Securinets, ACM and IEEE |
 
 ### 🛠️ What I build with
 
@@ -22,32 +42,15 @@
 | **MLOps & AIOps** | LangGraph agents, MCP servers, RAG (Qdrant, BM25, rerankers), LLM evaluation harnesses, Gemini Vision |
 | **Languages** | Go, Python, Bash, TypeScript, Java |
 
-### 🚀 Featured projects
+### 📂 More projects
 
-**[ShopFlow: cloud-native platform](https://github.com/meriem52/cloud-native-platform)** · *Cloud / DevOps*
-Go and FastAPI microservices (NATS JetStream, transactional outbox, PostgreSQL) shipped the production way: Terraform modules for a multi-AZ VPC, EKS with Karpenter and RDS, CI with OIDC to AWS, Helm charts validated by kubeconform and helm-unittest, and GitOps delivery with Argo CD ApplicationSets and automated image promotion. Built in 35+ documented increments ([roadmap](https://github.com/meriem52/cloud-native-platform/blob/main/ROADMAP.md)).
-
-**[TerraPilot: agentic Infrastructure as Code](https://github.com/meriem52/terrapilot)** · *AIOps / Platform engineering*
-Describe infrastructure in plain words and a LangGraph agent writes the Terraform, runs fmt/validate/plan, tflint, Checkov and policy-as-code (Python + Rego), fixes its own errors, and stops for a human. Applies are bound to a SHA-256 of the approved plan, every action is audit-logged, and the tools are exposed as an MCP server. Tracked with an eval suite (13/13 valid after self-correction).
-
-**[Multimodal shorts generation: MLOps deployment](https://github.com/meriem52/multimodal-short-formats-generation)** · *MLOps*
-I own the deployment layer of a team ML project that turns long videos into shorts: hardened Docker image, Helm chart with HPA/PDB, Argo CD + Terraform on kind, multi-arch release to GHCR with SBOM, SLSA provenance, Trivy and keyless Cosign signing, and Prometheus/Grafana metrics.
-
-**[PaperLens: RAG over 3GPP specs](https://github.com/meriem52/Chatbot_RAG)** · *LLM / MLOps*
-Hybrid retrieval (BM25 + Qdrant, RRF fusion, cross-encoder reranking) with verified citations, and an evaluation harness measuring Hit@K, Precision@K and MRR so retrieval changes are judged on numbers.
-
-**[Detection-as-Code SOC](https://github.com/meriem52/detection-as-code-soc)** · *SecOps*
-Sigma rules for Windows and AWS CloudTrail mapped to MITRE ATT&CK, gated by pytest in CI, converted to Elastic queries and measured with Atomic Red Team purple-team runs.
-
-<details>
-<summary><b>More projects</b></summary>
-
+- [PaperLens](https://github.com/meriem52/Chatbot_RAG): RAG over 3GPP specs with hybrid retrieval (BM25 + Qdrant, RRF, cross-encoder reranking), verified citations and a Hit@K / MRR evaluation harness.
+- [detection-as-code-soc](https://github.com/meriem52/detection-as-code-soc): Sigma rules mapped to MITRE ATT&CK, tested in CI and measured with Atomic Red Team.
 - [mini-mssp-soc](https://github.com/meriem52/mini-mssp-soc): multi-tenant SOC pipeline on Wazuh with per-client SLAs and MTTD/MTTR KPIs.
 - [handwritten-feedback-ai](https://github.com/meriem52/handwritten-feedback-ai): Gemini Vision pipeline that transcribes handwritten forms and classifies expectations, single-document and batch.
 - [sitesense](https://github.com/meriem52/sitesense): IoT-style building energy monitoring, Node.js + PostgreSQL API and an Expo app with a Three.js 3D room view, tested in CI.
 - [Distributed anomaly detection](https://github.com/meriem52/D-tection-Distribu-e-d-Anomalies-de-Consommation-CPU-et-Bande-Passante): mobile JADE agents and Python monitors detecting CPU and bandwidth anomalies, in Docker.
 
-</details>
 
 ### 🤝 Open source contributions
 
