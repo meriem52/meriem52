@@ -1,14 +1,12 @@
-<h1 align="center">Hi, I'm Mariem 👋</h1>
-<p align="center"><b>DevOps · Cloud · MLOps · AIOps</b> engineering student at INSAT</p>
+<p align="center"><img src="banner.svg" alt="Mariem Logtari: DevOps, Cloud, MLOps and AIOps engineering student" width="100%"></p>
+
 <p align="center">I build cloud-native platforms end to end (Terraform, Kubernetes, GitOps, CI/CD) and put ML and LLM systems into production with the same rigor: containers, supply-chain security, observability, evaluation and human-approved automation.</p>
 
 <p align="center">
-  <a href="https://meriem52.github.io/Mariem_logtari/"><img src="https://img.shields.io/badge/Portfolio-2557D6?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://meriem52.github.io/Mariem_logtari/"><img src="https://img.shields.io/badge/Portfolio-E0115F?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mariem-logtari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:mariem.logtari.pro@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
-
-🎯 Looking for a **4 to 6 month end-of-studies internship (PFE)** in DevOps, Cloud, SRE or MLOps from **February 2027**.
 
 ---
 

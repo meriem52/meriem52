@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs><radialGradient id="bg" cx="0.8" cy="0.3" r="0.9"><stop offset="0" stop-color="#1d3a7a"/><stop offset="0.6" stop-color="#0b1f4b"/></radialGradient></defs>
+  <style>
+    text{font-family:"Red Hat Display","Segoe UI",Helvetica,Arial,sans-serif}
+    .slab{fill:#fff;font-weight:700;font-size:17px;text-anchor:middle} .slab.top{fill:#ffc2d6}
+    .tag-l{fill:#fff;font-weight:700;font-size:15px;text-anchor:middle}
+    .station text{fill:#d6def6;font-size:14px;font-weight:700;text-anchor:middle}
+    .panel-t{fill:#0b1f4b;font-size:13px;font-weight:700}
+  </style>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <rect y="388" width="1200" height="12" fill="#e0115f"/>
+  <text x="64" y="120" fill="#9fb2e8" font-size="22" font-weight="500">Mariem Logtari · Engineering student at INSAT</text>
+  <text x="64" y="190" fill="#fff" font-size="58" font-weight="900">DevOps, Cloud,</text>
+  <text x="64" y="256" fill="#fff" font-size="58" font-weight="900">MLOps &amp; AIOps</text>
+  <text x="64" y="310" fill="#d6def6" font-size="21">Terraform · Kubernetes · GitOps · LLMs in production</text>
+  <circle cx="74" cy="346" r="6" fill="#ff4f8b"/>
+  <text x="90" y="352" fill="#fff" font-size="18" font-weight="700">Open to a 4–6 month internship from February 2027</text>
+  <g transform="translate(690 -12) scale(0.78)">
+          <defs>
+            <linearGradient id="g-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4f8b"/><stop offset="1" stop-color="#e0115f"/></linearGradient>
+            <linearGradient id="g-mid" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d6bff"/><stop offset="1" stop-color="#2346c8"/></linearGradient>
+            <linearGradient id="g-low" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d3a7a"/><stop offset="1" stop-color="#142b5e"/></linearGradient>
+            <linearGradient id="g-panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9eefb"/></linearGradient>
+          </defs>
+
+          
+          <ellipse cx="300" cy="452" rx="210" ry="26" fill="#050f2a" opacity=".55"/>
+
+          
+          <path d="M300 330 L500 395 L300 460 L100 395 Z" fill="url(#g-low)"/>
+          <path d="M100 395 L300 460 L300 478 L100 413 Z" fill="#0d1f47"/>
+          <path d="M300 460 L500 395 L500 413 L300 478 Z" fill="#0a1838"/>
+          <path d="M100 395 L300 330 L500 395" fill="none" stroke="#5e7fd6" stroke-width="1.5" opacity=".7"/>
+          <text x="300" y="402" class="slab">AWS · Terraform</text>
+
+          
+          <path d="M300 235 L500 300 L300 365 L100 300 Z" fill="url(#g-mid)"/>
+          <path d="M100 300 L300 365 L300 383 L100 318 Z" fill="#1c3aa6"/>
+          <path d="M300 365 L500 300 L500 318 L300 383 Z" fill="#162f88"/>
+          <path d="M100 300 L300 235 L500 300" fill="none" stroke="#9db4ff" stroke-width="1.5"/>
+          <g class="pods">
+            <g transform="translate(225 285)"><path d="M0 -15 L13 -7.5 L13 7.5 L0 15 L-13 7.5 L-13 -7.5 Z" fill="#ffffff"/><path d="M0 0 L13 -7.5 L13 7.5 L0 15 Z" fill="#c9d6ff"/></g>
+            <g transform="translate(270 300)"><path d="M0 -15 L13 -7.5 L13 7.5 L0 15 L-13 7.5 L-13 -7.5 Z" fill="#ffffff"/><path d="M0 0 L13 -7.5 L13 7.5 L0 15 Z" fill="#c9d6ff"/></g>
+            <g transform="translate(315 285)"><path d="M0 -15 L13 -7.5 L13 7.5 L0 15 L-13 7.5 L-13 -7.5 Z" fill="#ffffff"/><path d="M0 0 L13 -7.5 L13 7.5 L0 15 Z" fill="#c9d6ff"/></g>
+            <g transform="translate(360 300)"><path d="M0 -15 L13 -7.5 L13 7.5 L0 15 L-13 7.5 L-13 -7.5 Z" fill="#ffffff"/><path d="M0 0 L13 -7.5 L13 7.5 L0 15 Z" fill="#c9d6ff"/></g>
+            <g transform="translate(300 320)"><path d="M0 -15 L13 -7.5 L13 7.5 L0 15 L-13 7.5 L-13 -7.5 Z" fill="#ff4f8b"/><path d="M0 0 L13 -7.5 L13 7.5 L0 15 Z" fill="#c40d52"/></g>
+          </g>
+          <text x="100" y="258" class="tag-l">Kubernetes · Argo CD</text>
+
+          
+          <path d="M300 140 L440 185 L300 230 L160 185 Z" fill="url(#g-top)"/>
+          <path d="M160 185 L300 230 L300 246 L160 201 Z" fill="#b30c4c"/>
+          <path d="M300 230 L440 185 L440 201 L300 246 Z" fill="#930a3f"/>
+          <path d="M160 185 L300 140 L440 185" fill="none" stroke="#ffc2d6" stroke-width="1.5"/>
+          <circle cx="262" cy="185" r="7" fill="#fff"/><circle cx="300" cy="172" r="7" fill="#fff"/><circle cx="338" cy="185" r="7" fill="#fff"/><circle cx="300" cy="198" r="7" fill="#fff"/>
+          <path d="M262 185 L300 172 L338 185 L300 198 Z M262 185 L338 185 M300 172 L300 198" stroke="#fff" stroke-width="2" fill="none" opacity=".8"/>
+          <text x="300" y="128" class="slab top">Models &amp; AI agents</text>
+
+          
+          <path d="M28 70 H120 Q140 70 150 82 L214 160" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 12" opacity=".85"/>
+          <g class="station"><circle cx="28" cy="70" r="9" fill="#0b1f4b" stroke="#fff" stroke-width="3"/><text x="28" y="46">git push</text></g>
+          <g class="station"><circle cx="82" cy="70" r="9" fill="#0b1f4b" stroke="#fff" stroke-width="3"/><text x="82" y="100">CI · scan</text></g>
+          <g class="station"><circle cx="138" cy="72" r="9" fill="#e0115f" stroke="#fff" stroke-width="3"/><text x="146" y="46">signed</text></g>
+
+          
+          <g transform="translate(400 40)">
+            <rect x="4" y="6" width="148" height="92" rx="10" fill="#050f2a" opacity=".5"/>
+            <rect width="148" height="92" rx="10" fill="url(#g-panel)"/>
+            <text x="14" y="24" class="panel-t">p95 latency</text>
+            <path d="M14 70 L34 62 L52 66 L72 48 L90 54 L108 36 L134 40" fill="none" stroke="#2346c8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="M14 70 L34 62 L52 66 L72 48 L90 54 L108 36 L134 40 L134 80 L14 80 Z" fill="#2346c8" opacity=".12"/>
+            <circle cx="108" cy="36" r="5" fill="#e0115f"/>
+          </g>
+          <path d="M455 132 L440 168" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 6" opacity=".6"/>
+        </g>
+</svg>
